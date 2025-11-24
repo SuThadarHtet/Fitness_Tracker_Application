@@ -1,0 +1,10 @@
+[28-Oct-2025 08:32:04 Europe/Berlin] PHP Warning:  Undefined variable $conn in C:\xampp\htdocs\FitBlossom\get_profile.php on line 24
+[28-Oct-2025 08:32:04 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in C:\xampp\htdocs\FitBlossom\get_profile.php:24
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\FitBlossom\get_profile.php on line 24
+[28-Oct-2025 08:56:03 Europe/Berlin] PHP Warning:  Undefined variable $conn in C:\xampp\htdocs\FitBlossom\get_profile.php on line 25
+[28-Oct-2025 08:56:03 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in C:\xampp\htdocs\FitBlossom\get_profile.php:25
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\FitBlossom\get_profile.php on line 25
